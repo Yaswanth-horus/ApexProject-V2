@@ -132,8 +132,8 @@ The registry stores the Docker images CI builds. It is created by hand (not by
 Terraform) because it must survive when you destroy the cluster.
 
 ```powershell
-az group create --name CredInfra-RG --location canadacentral
-az acr create --resource-group CredInfra-RG --name apexacrrk07 --sku Basic
+az group create --name ApexInfra-RG --location canadacentral
+az acr create --resource-group ApexInfra-RG --name apexacrrk07 --sku Basic
 ```
 
 Use **your** ACR name from Part 3. Check: Azure portal → *Container registries* →
@@ -413,7 +413,7 @@ node, so the cluster may add a node (normal).
 ### 9.3 Azure OpenAI - AI briefing and the "Ask ApexAI" chat (15 minutes)
 
 1. Azure portal → **Create a resource** → search **Azure OpenAI** → *Create*:
-   resource group `CredInfra-RG`, region e.g. *East US 2* or *Sweden Central* (where your
+   resource group `ApexInfra-RG`, region e.g. *East US 2* or *Sweden Central* (where your
    model is available), name `apexpayai-rk07`, pricing tier *Standard S0* → *Review +
    create* → *Create*.
 2. Open the resource → **Go to Azure AI Foundry portal** → **Deployments** → **Deploy
@@ -521,7 +521,7 @@ The ingress IP and therefore your URLs may change after a destroy.
 | Terraform: *name … is already taken* / *StorageAccountAlreadyTaken* / *already exists* | A global name is not unique - check Part 3 (#3-#7) |
 | Terraform: *AuthorizationFailed … roleAssignments/write* | `sc-new` is missing the **Owner** role (Part 6.1, steps 5-6) |
 | Terraform: *PrincipalNotFound* | `adminObjectIds` still has the instructor's ID (Part 3, #8) |
-| Terraform: *Registry … not found* | The ACR name or its resource group (`CredInfra-RG`) differs from `terraform/variables.tf` |
+| Terraform: *Registry … not found* | The ACR name or its resource group (`ApexInfra-RG`) differs from `terraform/variables.tf` |
 | Terraform: *Error acquiring the state lock* | Another CD run is active, or a cancelled run left a lock: when no run is active, `az storage blob lease break --account-name apexpaytfstaterk07 -c tfstate -b apexpay.tfstate` |
 | Pods *Pending*, *Insufficient cpu/memory* | The cluster is adding a node - wait a few minutes. *in backoff after failed scale-up* = vCPU quota: `az vm list-usage -l canadacentral -o table`, request more under Subscriptions → Usage + quotas |
 | Browser warns about the certificate | Let's Encrypt limits for the shared sslip.io domain - wait and run CD again, or set `tlsIssuer: selfsigned` in `apexpay-cd.yml` |

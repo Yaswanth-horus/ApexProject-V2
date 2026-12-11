@@ -21,7 +21,7 @@
 # Destroy: run manually with "Destroy all Azure infrastructure" ticked.
 #
 # Azure DevOps setup: Pipelines -> New pipeline -> Azure Repos Git ->
-# apexwithaiops -> Existing YAML file -> /pipelines/apexpay-cd.yml,
+# ApexPay -> Existing YAML file -> /pipelines/apexpay-cd.yml,
 # name it apexpay-cd.
 # =====================================================================
 
@@ -75,7 +75,7 @@ variables:
   # pipeline identity (az ad signed-in-user show --query id -o tsv).
   # Passed to Terraform as TF_VAR_admin_object_ids.
   - name: adminObjectIds
-    value: '["59d2a4b1-40b0-432d-8419-79210d4467cd"]'
+    value: 
 
 pool:
   vmImage: ubuntu-latest

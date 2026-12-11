@@ -13,7 +13,7 @@
 # those exact images.
 #
 # Azure DevOps setup: Pipelines -> New pipeline -> Azure Repos Git ->
-# apexwithaiops -> Existing YAML file -> /pipelines/apexpay-ci.yml
+# ApexPay -> Existing YAML file -> /pipelines/apexpay-ci.yml
 # Name the pipeline apexpay-ci: apexpay-cd.yml is triggered by that name.
 # =====================================================================
 

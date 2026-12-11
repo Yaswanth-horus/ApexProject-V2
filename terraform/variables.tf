@@ -90,7 +90,7 @@ variable "acr_name" {
 
 variable "acr_resource_group_name" {
   type    = string
-  default = "CredInfra-RG"
+  default = "ApexInfra-RG"
 }
 
 # ----- PostgreSQL -----
