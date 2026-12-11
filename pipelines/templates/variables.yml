@@ -1,0 +1,24 @@
+# =====================================================================
+# Shared pipeline settings - the only place to change names
+# =====================================================================
+variables:
+  # Azure Resource Manager service connection (workload identity
+  # federation, Owner on the subscription) - Terraform, AKS, Key Vault
+  azureServiceConnection: sc-new
+
+  # Azure Container Registry (created manually, outside Terraform)
+  acrName: apexacrrk08
+  acrServiceConnection: apex-acr1          # Docker Registry service connection
+  acrLoginServer: apexacrrk08.azurecr.io
+  imageRepositoryPrefix: apexpay            # -> apexdemoacr.azurecr.io/apexpay/<service>
+
+  # Self-hosted SonarQube (container on a VM)
+  sonarServiceConnection: sqsc1
+
+  # Every image of one pipeline run gets the same immutable tag; dev, qa
+  # and prod later deploy exactly this tag (build once, promote).
+  imageTag: 1.0.$(Build.BuildId)
+
+  # Scanner versions are pinned so every run behaves the same; bump on purpose
+  trivyImage: aquasec/trivy:0.76.1
+  gitleaksImage: zricethezav/gitleaks:v8.30.1

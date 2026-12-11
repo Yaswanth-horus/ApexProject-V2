@@ -1,0 +1,135 @@
+/* ApexPay palette - same values as customer-portal/src/theme/theme.js */
+:root {
+  --apexpay-gold: #C8A24B;
+  --apexpay-gold-light: #F3D98B;
+  --apexpay-gold-dark: #9C7B2E;
+  --apexpay-bg: #0A0A0B;
+  --apexpay-paper: #141417;
+  --apexpay-text: #F5F6F7;
+  --apexpay-text-muted: rgba(245, 246, 247, 0.62);
+  --apexpay-border: rgba(255, 255, 255, 0.12);
+}
+
+.login-pf body {
+  background: radial-gradient(circle at 20% 0%, rgba(200, 162, 75, 0.18), transparent 45%), var(--apexpay-bg);
+}
+
+#kc-header-wrapper {
+  color: var(--apexpay-gold-light);
+  font-size: 30px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  text-transform: none;
+  padding: 48px 10px 24px;
+}
+
+#kc-header-wrapper::before {
+  content: "";
+  display: block;
+  width: 56px;
+  height: 56px;
+  margin: 0 auto 12px;
+  background: url("../img/apexpay.svg") center / contain no-repeat;
+}
+
+.card-pf {
+  background: var(--apexpay-paper);
+  color: var(--apexpay-text);
+  border: 1px solid var(--apexpay-border);
+  border-top: 4px solid var(--apexpay-gold);
+  border-radius: 12px;
+}
+
+#kc-page-title,
+.card-pf label,
+.card-pf .control-label,
+#kc-form-options,
+.kc-login-tooltip {
+  color: var(--apexpay-text);
+}
+
+.card-pf .pf-c-form-control,
+.card-pf .form-control,
+.card-pf input[type="text"],
+.card-pf input[type="email"],
+.card-pf input[type="password"] {
+  background: rgba(255, 255, 255, 0.04);
+  color: var(--apexpay-text);
+  border: 1px solid var(--apexpay-border);
+  border-radius: 8px;
+}
+
+/* Password fields sit in an input group with a show/hide button */
+.login-pf .card-pf .pf-c-input-group {
+  background: transparent;
+}
+
+/* Edge adds its own reveal button; Keycloak already has one */
+.login-pf .card-pf input::-ms-reveal {
+  display: none;
+}
+
+.login-pf .card-pf .pf-c-input-group .pf-c-form-control,
+.login-pf .card-pf .pf-c-input-group input {
+  background: rgba(255, 255, 255, 0.04);
+  color: var(--apexpay-text);
+  border: 1px solid var(--apexpay-border);
+  border-radius: 8px 0 0 8px;
+}
+
+.login-pf .card-pf .pf-c-input-group .pf-c-button.pf-m-control {
+  background: rgba(255, 255, 255, 0.06);
+  color: var(--apexpay-gold-light);
+  border: 1px solid var(--apexpay-border);
+  border-left: none;
+  border-radius: 0 8px 8px 0;
+}
+
+.login-pf .card-pf .pf-c-input-group .pf-c-button.pf-m-control::after {
+  border: none;
+}
+
+.card-pf .pf-c-form-control:focus,
+.card-pf input:focus {
+  border-color: var(--apexpay-gold);
+  outline: none;
+}
+
+.card-pf .pf-c-button.pf-m-primary,
+.card-pf .btn-primary {
+  background: linear-gradient(135deg, var(--apexpay-gold-light) 0%, var(--apexpay-gold) 48%, var(--apexpay-gold-dark) 100%);
+  border: none;
+  border-radius: 8px;
+  color: var(--apexpay-bg);
+  font-weight: 600;
+}
+
+/* "Or sign in with" - Google keeps its own white button (brand guidelines) */
+#kc-social-providers hr {
+  border-top-color: var(--apexpay-border);
+}
+
+#kc-social-providers .pf-c-button,
+#kc-social-providers a {
+  border-radius: 8px;
+}
+
+.card-pf a,
+#kc-registration a,
+#kc-info-wrapper a {
+  color: var(--apexpay-gold-light);
+}
+
+#kc-info,
+#kc-info-wrapper {
+  background: transparent;
+  color: var(--apexpay-text-muted);
+  border-top: 1px solid var(--apexpay-border);
+}
+
+.kc-feedback-text,
+.pf-c-helper-text,
+#input-error,
+.kc-input-error-message {
+  color: #F87171;
+}
