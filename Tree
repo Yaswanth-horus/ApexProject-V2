@@ -1,0 +1,58 @@
+
+START-ALL.PS1
+│
+├── Select deployment mode
+│   ├── LOCAL
+│   │   └── Existing local startup (unchanged)
+│   │
+│   └── AZURE
+│       │
+│       ├── Step 1: Subscription ID
+│       ├── Step 2: Tenant ID
+│       ├── Step 3: Resource Group
+│       ├── Step 4: Azure Region
+│       ├── Step 5: Azure DevOps Organisation
+│       ├── Step 6: Organisation URL
+│       ├── Step 7: Azure DevOps Project
+│       ├── Step 8: Infrastructure Pipeline ID
+│       ├── Step 9: Application Pipeline ID
+│       ├── Step 10: Environment
+│       └── Step 11: Domain Name
+│
+│       ├── Validate Azure authentication
+│       ├── Validate Azure DevOps authentication
+│       ├── Validate bootstrap prerequisites
+│       ├── Validate Terraform backend
+│       ├── Validate service connections and permissions
+│       │
+│       ├── Trigger infrastructure pipeline
+│       │   └── Terraform init → plan → approval → apply
+│       │
+│       ├── Trigger application pipeline
+│       │   └── Build → scan → publish → Helm deploy
+│       │
+│       └── Verify deployment
+│           ├── AKS workloads
+│           ├── Application endpoints
+│           ├── Prometheus targets
+│           └── Grafana
+
+STATUS-ALL.PS1
+│
+├── Select Local / Azure
+├── Check tools and authentication
+├── Check infrastructure
+├── Check application health
+└── Check monitoring
+
+STOP-ALL.PS1
+│
+├── Select Local / Azure
+│   ├── LOCAL → Existing safe shutdown
+│   └── AZURE
+│       ├── Confirm subscription and resource group
+│       ├── Generate Terraform destroy plan
+│       ├── Require explicit approval
+│       ├── Trigger destroy pipeline
+│       ├── Verify resource deletion
+│       └── Preserve Terraform backend and Azure DevOps

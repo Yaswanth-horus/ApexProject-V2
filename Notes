@@ -287,3 +287,4 @@ this is the clone to your computer HTTP : https://Horus-Blaze@dev.azure.com/Horu
 
 this is the Push an existing repository from command line  : git remote add origin https://Horus-Blaze@dev.azure.com/Horus-Blaze/ApexPay/_git/ApexPay
 git push -u origin --all
+

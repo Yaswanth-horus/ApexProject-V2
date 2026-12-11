@@ -1,0 +1,205 @@
+PS C:\Users\User\Documents\Dev-practice\proj\apexappaiops> az --version
+>> az account show
+>> az account list -o table
+>> az account list-locations -o table
+azure-cli                         2.89.1 *
+
+core                              2.89.1 *
+telemetry                          1.1.0
+
+Dependencies:
+msal                              1.36.0
+azure-mgmt-resource               24.0.0
+
+Python location 'C:\Program Files\Microsoft SDKs\Azure\CLI2\python.exe'
+Config directory 'C:\Users\User\.azure'
+Extensions directory 'C:\Users\User\.azure\cliextensions'
+
+Python (Windows) 3.14.6 (tags/v3.14.6:c63aec6, Jun 10 2026, 10:26:10) [MSC v.1944 64 bit (AMD64)]
+
+Legal docs and information: aka.ms/AzureCliLegal
+
+
+You have 2 update(s) available. Consider updating your CLI installation with 'az upgrade'
+{
+  "environmentName": "AzureCloud",
+  "homeTenantId": "96cf4c03-3cd7-41ac-a972-dab628a2feb1",
+  "id": "cada03c6-726b-43d7-af41-c015b8c45a55",
+  "isDefault": true,
+  "managedByTenants": [],
+  "name": "Azure subscription 1",
+  "state": "Enabled",
+  "tenantDefaultDomain": "ysai4501gmail.onmicrosoft.com",
+  "tenantDisplayName": "Default Directory",
+  "tenantId": "96cf4c03-3cd7-41ac-a972-dab628a2feb1",
+  "user": {
+    "name": "ysai4501@gmail.com",
+    "type": "user"
+  }
+}
+Name                  CloudName    SubscriptionId                        TenantId                              State    IsDefault
+--------------------  -----------  ------------------------------------  ------------------------------------  -------  -----------
+Azure subscription 1  AzureCloud   cada03c6-726b-43d7-af41-c015b8c45a55  96cf4c03-3cd7-41ac-a972-dab628a2feb1  Enabled  True
+DisplayName               Name                 RegionalDisplayName
+------------------------  -------------------  -------------------------------------
+East US                   eastus               (US) East US
+West US 2                 westus2              (US) West US 2
+Australia East            australiaeast        (Asia Pacific) Australia East
+Southeast Asia            southeastasia        (Asia Pacific) Southeast Asia
+North Europe              northeurope          (Europe) North Europe
+Sweden Central            swedencentral        (Europe) Sweden Central
+West Europe               westeurope           (Europe) West Europe
+UK South                  uksouth              (UK) UK South
+Central US                centralus            (US) Central US
+South Africa North        southafricanorth     (Africa) South Africa North
+Central India             centralindia         (Asia Pacific) Central India
+East Asia                 eastasia             (Asia Pacific) East Asia
+India South Central       indiasouthcentral    (Asia Pacific) India South Central
+Indonesia Central         indonesiacentral     (Asia Pacific) Indonesia Central
+Japan East                japaneast            (Asia Pacific) Japan East
+Japan West                japanwest            (Asia Pacific) Japan West
+Korea Central             koreacentral         (Asia Pacific) Korea Central
+Malaysia West             malaysiawest         (Asia Pacific) Malaysia West
+New Zealand North         newzealandnorth      (Asia Pacific) New Zealand North
+Southeast Asia 3          southeastasia3       (Asia Pacific) Southeast Asia 3
+Taiwan North              taiwannorth          (Asia Pacific) Taiwan North
+Canada Central            canadacentral        (Canada) Canada Central
+Austria East              austriaeast          (Europe) Austria East
+Belgium Central           belgiumcentral       (Europe) Belgium Central
+Denmark East              denmarkeast          (Europe) Denmark East
+France Central            francecentral        (Europe) France Central
+Germany West Central      germanywestcentral   (Europe) Germany West Central
+Italy North               italynorth           (Europe) Italy North
+Norway East               norwayeast           (Europe) Norway East
+Poland Central            polandcentral        (Europe) Poland Central
+Spain Central             spaincentral         (Europe) Spain Central
+Switzerland North         switzerlandnorth     (Europe) Switzerland North
+Mexico Central            mexicocentral        (Mexico) Mexico Central
+UAE North                 uaenorth             (Middle East) UAE North
+Brazil South              brazilsouth          (South America) Brazil South
+Chile Central             chilecentral         (South America) Chile Central
+East US 2 EUAP            eastus2euap          (US) East US 2 EUAP
+Israel Central            israelcentral        (Middle East) Israel Central
+Qatar Central             qatarcentral         (Middle East) Qatar Central
+Central US (Stage)        centralusstage       (US) Central US (Stage)
+East US (Stage)           eastusstage          (US) East US (Stage)
+East US 2 (Stage)         eastus2stage         (US) East US 2 (Stage)
+North Central US (Stage)  northcentralusstage  (US) North Central US (Stage)
+South Central US (Stage)  southcentralusstage  (US) South Central US (Stage)
+West US (Stage)           westusstage          (US) West US (Stage)
+West US 2 (Stage)         westus2stage         (US) West US 2 (Stage)
+Asia                      asia                 Asia
+Asia Pacific              asiapacific          Asia Pacific
+Australia                 australia            Australia
+Austria                   austria              Austria
+Belgium                   belgium              Belgium
+Brazil                    brazil               Brazil
+Canada                    canada               Canada
+Chile                     chile                Chile
+Denmark                   denmark              Denmark
+Europe                    europe               Europe
+Finland                   finland              Finland
+France                    france               France
+Germany                   germany              Germany
+Global                    global               Global
+India                     india                India
+Indonesia                 indonesia            Indonesia
+Israel                    israel               Israel
+Italy                     italy                Italy
+Japan                     japan                Japan
+Korea                     korea                Korea
+Malaysia                  malaysia             Malaysia
+Mexico                    mexico               Mexico
+New Zealand               newzealand           New Zealand
+Norway                    norway               Norway
+Poland                    poland               Poland
+Qatar                     qatar                Qatar
+Saudi Arabia              saudiarabia          Saudi Arabia
+Singapore                 singapore            Singapore
+South Africa              southafrica          South Africa
+Spain                     spain                Spain
+Sweden                    sweden               Sweden
+Switzerland               switzerland          Switzerland
+Taiwan                    taiwan               Taiwan
+United Arab Emirates      uae                  United Arab Emirates
+United Kingdom            uk                   United Kingdom
+United States             unitedstates         United States
+United States EUAP        unitedstateseuap     United States EUAP
+East Asia (Stage)         eastasiastage        (Asia Pacific) East Asia (Stage)
+Southeast Asia (Stage)    southeastasiastage   (Asia Pacific) Southeast Asia (Stage)
+East US 2                 eastus2              (US) East US 2
+East US STG               eastusstg            (US) East US STG
+South Central US          southcentralus       (US) South Central US
+West US 3                 westus3              (US) West US 3
+North Central US          northcentralus       (US) North Central US
+West US                   westus               (US) West US
+Jio India West            jioindiawest         (Asia Pacific) Jio India West
+Central US EUAP           centraluseuap        (US) Central US EUAP
+South Central US STG      southcentralusstg    (US) South Central US STG
+West Central US           westcentralus        (US) West Central US
+South Africa West         southafricawest      (Africa) South Africa West
+Australia Central         australiacentral     (Asia Pacific) Australia Central
+Australia Central 2       australiacentral2    (Asia Pacific) Australia Central 2
+Australia Southeast       australiasoutheast   (Asia Pacific) Australia Southeast
+Jio India Central         jioindiacentral      (Asia Pacific) Jio India Central
+Korea South               koreasouth           (Asia Pacific) Korea South
+South India               southindia           (Asia Pacific) South India
+West India                westindia            (Asia Pacific) West India
+Canada East               canadaeast           (Canada) Canada East
+France South              francesouth          (Europe) France South
+Germany North             germanynorth         (Europe) Germany North
+Norway West               norwaywest           (Europe) Norway West
+Switzerland West          switzerlandwest      (Europe) Switzerland West
+UAE Central               uaecentral           (Middle East) UAE Central
+Brazil Southeast          brazilsoutheast      (South America) Brazil Southeast
+UK West                   ukwest               (UK) UK West
+PS C:\Users\User\Documents\Dev-practice\proj\apexappaiops> az acr list -o table
+
+PS C:\Users\User\Documents\Dev-practice\proj\apexappaiops> az acr repository list --name <ACR_NAME> -o table
+At line:1 char:31
++ az acr repository list --name <ACR_NAME> -o table
++                               ~
+The '<' operator is reserved for future use.
+    + CategoryInfo          : ParserError: (:) [], ParentContainsErrorRecordException
+    + FullyQualifiedErrorId : RedirectionNotSupported
+ 
+PS C:\Users\User\Documents\Dev-practice\proj\apexappaiops> az group list -o table
+Name                                                 Location    Status
+---------------------------------------------------  ----------  ---------
+ResourceMoverRG-canadacentral-eastus-eus2            eastus2     Succeeded
+VisualStudioOnline-81716FFDFA7F4A8CBAF26CB2A03E374E  southindia  Succeeded
+NetworkWatcherRG                                     eastus      Succeeded
+PS C:\Users\User\Documents\Dev-practice\proj\apexappaiops> az resource list -o table
+Name                         ResourceGroup                                        Location    Type                               Status
+---------------------------  ---------------------------------------------------  ----------  ---------------------------------  ---------
+MoveCollection-cnc-eus-eus2  ResourceMoverRG-canadacentral-eastus-eus2            eastus2     Microsoft.Migrate/moveCollections  Succeeded
+Horus-Blaze                  VisualStudioOnline-81716FFDFA7F4A8CBAF26CB2A03E374E  southindia  microsoft.visualstudio/account     Succeeded
+NetworkWatcher_eastus        NetworkWatcherRG                                     eastus      Microsoft.Network/networkWatchers  Succeeded
+PS C:\Users\User\Documents\Dev-practice\proj\apexappaiops> az aks list -o table
+
+PS C:\Users\User\Documents\Dev-practice\proj\apexappaiops> az vm list -o table
+>> az vm list -d -o table
+
+
+PS C:\Users\User\Documents\Dev-practice\proj\apexappaiops> az storage account list -o table
+
+
+PS C:\Users\User\Documents\Dev-practice\proj\apexappaiops> 
+>> az webapp list -o table
+>> 
+>> 
+>> az network vnet list -o table
+>> 
+>> 
+>> az network nsg list -o table
+>> 
+>> 
+>> az network public-ip list -o table
+>> az network lb list -o table
+>> 
+
+
+
+
+
+PS C:\Users\User\Documents\Dev-practice\proj\apexappaiops> 
